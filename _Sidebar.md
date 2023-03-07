@@ -11,7 +11,7 @@
 <ul>
 <li><a href="https://github.com/PetDiary-team/petdiary-client/wiki/23.03.03-%EA%B8%88%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">23.03.03 금요일 </a></li>
 <li><a href="https://github.com/PetDiary-team/petdiary-client/wiki/23.03.06-%EC%9B%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">23.03.06 월요일 </a></li>
-<li><a href="">23.03.07 화요일 </a></li>
+<li><a href="https://github.com/PetDiary-team/petdiary-client/wiki/23.03.07-%ED%99%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">23.03.07 화요일 </a></li>
 </ul>
 </details>
 <details>
