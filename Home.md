@@ -14,7 +14,7 @@ Pet-Diary 프로젝트의 wiki페이지에 오신걸 환영합니다.🤗
 
 ## 데일리 스크럼
 
-#### 3월 (10일~28일)
+#### 3월 (3일~28일)
 |일|월|화|수|목|금|토|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 ||||1|2|[3](https://github.com/PetDiary-team/petdiary-client/wiki/23.03.03-%EA%B8%88%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|4|
