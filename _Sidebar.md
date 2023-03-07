@@ -1,4 +1,5 @@
-<h2> 🎨 Agile Process </h2>
+<h1><a href="https://github.com/PetDiary-team/petdiary-client/wiki"> 🍀 Home </a></h1>
+<h2> &nbsp;🎨 Agile Process </h2>
 <details>
 <summary>🛠️ Scrum </summary>
 <ul>
