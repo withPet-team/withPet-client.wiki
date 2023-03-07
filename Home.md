@@ -1,0 +1,40 @@
+멋쟁이사자처럼 프론트엔드 스쿨 4기 LAB 9 <br>
+Pet-Diary 프로젝트의 wiki페이지에 오신걸 환영합니다.🤗
+
+저희 팀의 룰과 스프린트 과정을 남기는 공간입니다 :)
+
+
+
+## Pet-Diary 프로젝트 구성원😉
+
+|[백승연](https://github.com/qorbaxk)|[김성은](https://github.com/sungeunnn)|[박재석](https://github.com/jaesukpark77)|[이원준](https://github.com/copiCat0)|[채하은](https://github.com/chaehaeun)|
+|---|---|---|---|---|
+|![백승연](https://avatars.githubusercontent.com/u/97217443?v=4)|<img src="https://avatars.githubusercontent.com/u/109890241?v=4" />|<img src="https://avatars.githubusercontent.com/u/73949086?v=4"/>|<img src="https://avatars.githubusercontent.com/u/80018207?v=4" />|<img src="https://avatars.githubusercontent.com/u/103991310?v=4" />|
+
+
+## 데일리 스크럼
+
+#### 3월 (10일~28일)
+|일|월|화|수|목|금|토|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+||||1|2|3|4|
+|5|6|7|8|9|10|11|
+|12|13|14|15|16|17|18|
+|19|20|21|22|23|24|25|
+|26|27|28|29|30|31||
+
+
+
+
+## 주간 스프린트 회의
+
+|Week1|Week2|Week3|Week4|
+|:-:|:-:|:-:|:-:|
+|3월 6일 ~ 3월 12일|3월 13일 ~ 3월 19일|3월 20일 ~ 3월 26일|3월 27일 ~ 3월 28일|
+
+## 주간 스프린트 회고
+
+|Week1|Week2|Week3|Week4|
+|:-:|:-:|:-:|:-:|
+|3월 6일 ~ 3월 12일|3월 13일 ~ 3월 19일|3월 20일 ~ 3월 26일|3월 27일 ~ 3월 28일|
+
