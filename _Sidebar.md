@@ -14,6 +14,24 @@
 <li><a href="">23.03.07 데일리 스크럼 </a></li>
 </ul>
 </details>
+<details>
+<summary>👣 Weekly Sprint Planning Meeting </summary>
+<ul>
+<li><a href="">Week 1</a></li>
+<li><a href="">Week 2</a></li>
+<li><a href="">Week 3</a></li>
+<li><a href="">Week 4</a></li>
+</ul>
+</details>
+<details>
+<summary>👀 Weekly Sprint Retrospective </summary>
+<ul>
+<li><a href="">Week 1</a></li>
+<li><a href="">Week 2</a></li>
+<li><a href="">Week 3</a></li>
+<li><a href="">Week 4</a></li>
+</ul>
+</details>
 <h2> &nbsp;📚 Ground Rule </h2>
 <ul>
 <li><a href="">Commit Convention</a></li>
