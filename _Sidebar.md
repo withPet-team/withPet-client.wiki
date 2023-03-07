@@ -1,9 +1,9 @@
 <h1><a href="https://github.com/PetDiary-team/petdiary-client/wiki"> 🍀 Home </a></h1>
 <h2> &nbsp;🗓️ Planning </h2>
 <ul>
-<li><a href="">⚙️ Skill spec</a></li>
-<li><a href="">📜 Feature list</a></li>
-<li><a href="">🎬 Demo</a></li>
+<li><a href="">⚙️ Skill Spec</a></li>
+<li><a href="">📜 Product Backlog</a></li>
+<li><a href="">📋 Project Proposal</a></li>
 </ul>
 <h2> &nbsp;🎨 Agile Process </h2>
 <details>
@@ -14,3 +14,8 @@
 <li><a href="">23.03.07 데일리 스크럼 </a></li>
 </ul>
 </details>
+<h2> &nbsp;📚 Ground Rule </h2>
+<ul>
+<li><a href="">Commit Convention</a></li>
+<li><a href="">Coding Convention</a></li>
+</ul>
