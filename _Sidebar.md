@@ -2,8 +2,8 @@
 <h2> &nbsp;🗓️ Planning </h2>
 <ul>
 <li><a href="">⚙️ Skill Spec</a></li>
-<li><a href="">📜 Product Backlog</a></li>
-<li><a href="">📋 Project Proposal</a></li>
+<li><a href="https://github.com/orgs/PetDiary-team/projects/1">📜 Product Backlog</a></li>
+<li><a href="https://docs.google.com/presentation/d/1lSG1bEh4POeOwxmzAJsRfepttcMnI1PqYiAKAs0dU0o/edit?usp=sharing">📋 Project Proposal</a></li>
 </ul>
 <h2> &nbsp;🎨 Agile Process </h2>
 <details>
