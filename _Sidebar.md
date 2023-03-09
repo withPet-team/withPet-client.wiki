@@ -36,5 +36,5 @@
 <h2> &nbsp;📚 Ground Rule </h2>
 <ul>
 <li><a href="https://github.com/PetDiary-team/petdiary-client/wiki/git-commit-message-convention">Commit Convention</a></li>
-<li><a href="">Coding Convention</a></li>
+<li><a href="https://github.com/PetDiary-team/petdiary-client/wiki/Coding-Convention">Coding Convention</a></li>
 </ul>
