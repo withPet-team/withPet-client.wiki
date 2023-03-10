@@ -9,6 +9,7 @@
 - ❇️ `:sparkles:` : 새로운 '기능' 추가 (Feat)
 - 🐞 `:lady_beetle:` : 버그 수정 (Fix)
 - 💄 `:lipstick:` : UI/Style 추가 및 업데이트 (Style)
+- 🔨 `:hammer:` : 리팩토링 (Refactor)
 - 🔧 `:wrench:` : 구성 파일 수정 (Chore)
 - 📝 `:memo:` : 문서 생성/업데이트 (Docs)
 - 🚧 `:construction:` : EsLint, Dependency, Config 파일 등의 수정 사항 (Setting)
