@@ -21,7 +21,7 @@
 <details>
 <summary>👣 Weekly Sprint Planning Meeting </summary>
 <ul>
-<li><a href="">Week 1</a></li>
+<li><a href="https://github.com/PetDiary-team/petdiary-client/wiki/Week1-(03.13-~-03.19)-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98">Week 1 (03.13 ~ 03.19)</a></li>
 <li><a href="">Week 2</a></li>
 <li><a href="">Week 3</a></li>
 <li><a href="">Week 4</a></li>
@@ -30,7 +30,7 @@
 <details>
 <summary>👀 Weekly Sprint Retrospective </summary>
 <ul>
-<li><a href="https://github.com/PetDiary-team/petdiary-client/wiki/Week1-(03.13-~-03.19)-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98">Week 1 (03.13 ~ 03.19)</a></li>
+<li><a href="">Week 1 (03.13 ~ 03.19)</a></li>
 <li><a href="">Week 2</a></li>
 <li><a href="">Week 3</a></li>
 <li><a href="">Week 4</a></li>
