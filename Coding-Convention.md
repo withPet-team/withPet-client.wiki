@@ -12,6 +12,24 @@
 - 클래스명은 케밥케이스로 사용
 - 재사용 가능한 부분은 클래스로 만들기
 
+## prettier
+```
+{
+  "printWidth": 80,
+  "tabWidth": 2,
+  "useTabs": false,
+  "semi": false,
+  "singleQuote": false,
+  "trailingComma": "all",
+  "bracketSpacing": true,
+  "arrowParens": "avoid",
+  "endOfLine": "auto",
+  "editor.formatOnSave": false,
+  "editor.wordWrap": "on"
+}
+
+```
+
 ## esLint
 ```
 rules: {
