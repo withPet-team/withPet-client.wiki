@@ -20,7 +20,7 @@
 <li><a href="https://github.com/withPet-team/withPet-client/wiki/23.03.15-%EC%88%98%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">23.03.15 수요일 </a></li>
 <li><a href="https://github.com/withPet-team/withPet-client/wiki/23.03.16-%EB%AA%A9%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">23.03.16 목요일 </a></li>
 <li><a href="https://github.com/withPet-team/withPet-client/wiki/23.03.17-%EA%B8%88%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">23.03.17 금요일 </a></li>
-<li><a href=https://github.com/withPet-team/withPet-client/wiki/23.03.20-%EC%9B%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">23.03.20 월요일 </a></li>
+<li><a href="https://github.com/withPet-team/withPet-client/wiki/23.03.20-%EC%9B%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">23.03.20 월요일 </a></li>
 </ul>
 </details>
 <details>
