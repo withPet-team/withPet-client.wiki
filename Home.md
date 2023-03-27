@@ -36,5 +36,5 @@ Pet-Diary 프로젝트의 wiki페이지에 오신걸 환영합니다.🤗
 
 |Week1|Week2|Week3|Week4|
 |:-:|:-:|:-:|:-:|
-|[3월 13일 ~ 3월 19일](https://github.com/withPet-team/withPet-client/wiki/Week1-(03.13-~-03.19)-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|3월 20일 ~ 3월 26일|3월 27일 ~ 4월 2일|4월 3일 ~ 4월 9일|
+|[3월 13일 ~ 3월 19일](https://github.com/withPet-team/withPet-client/wiki/Week1-(03.13-~-03.19)-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[3월 20일 ~ 3월 26일](https://github.com/withPet-team/withPet-client/wiki/Week2-(03.20-~-03.26)-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|3월 27일 ~ 4월 2일|4월 3일 ~ 4월 9일|
 
