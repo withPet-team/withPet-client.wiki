@@ -28,13 +28,13 @@ Pet-Diary 프로젝트의 wiki페이지에 오신걸 환영합니다.🤗
 
 ## 주간 스프린트 회의
 
-|Week1|Week2|Week3|Week4|
-|:-:|:-:|:-:|:-:|
-|[3월 13일 ~ 3월 19일](https://github.com/PetDiary-team/petdiary-client/wiki/Week1-(03.13-~-03.19)-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[3월 20일 ~ 3월 26일](https://github.com/withPet-team/withPet-client/wiki/Week2-(03.20-~-03.26)-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[3월 27일 ~ 4월 2일](https://github.com/withPet-team/withPet-client/wiki/Week3-(03.27-~-04.02)-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|4월 3일 ~ 4월 9일|
+|Week1|Week2|Week3|
+|:-:|:-:|:-:|
+|[3월 13일 ~ 3월 19일](https://github.com/PetDiary-team/petdiary-client/wiki/Week1-(03.13-~-03.19)-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[3월 20일 ~ 3월 26일](https://github.com/withPet-team/withPet-client/wiki/Week2-(03.20-~-03.26)-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[3월 27일 ~ 4월 2일](https://github.com/withPet-team/withPet-client/wiki/Week3-(03.27-~-04.02)-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|
 
 ## 주간 스프린트 회고
 
-|Week1|Week2|Week3|Week4|
-|:-:|:-:|:-:|:-:|
-|[3월 13일 ~ 3월 19일](https://github.com/withPet-team/withPet-client/wiki/Week1-(03.13-~-03.19)-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[3월 20일 ~ 3월 26일](https://github.com/withPet-team/withPet-client/wiki/Week2-(03.20-~-03.26)-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|3월 27일 ~ 4월 2일|4월 3일 ~ 4월 9일|
+|Week1|Week2|Week3|
+|:-:|:-:|:-:|
+|[3월 13일 ~ 3월 19일](https://github.com/withPet-team/withPet-client/wiki/Week1-(03.13-~-03.19)-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[3월 20일 ~ 3월 26일](https://github.com/withPet-team/withPet-client/wiki/Week2-(03.20-~-03.26)-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|3월 27일 ~ 4월 2일|
 
